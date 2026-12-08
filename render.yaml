@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: tuantuan-playtest-survey
+    runtime: node
+    plan: free
+    region: singapore
+    branch: mini-review-ui
+    buildCommand: node --check intake/server.mjs
+    startCommand: node intake/server.mjs
+    healthCheckPath: /healthz
